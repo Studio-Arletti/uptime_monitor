@@ -1,7 +1,7 @@
 url: $NOMINATIM_URL
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-17T07:29:21.389Z
+status: up
+code: 200
+responseTime: 263
+lastUpdated: 2026-12-17T07:35:10.548Z
 startTime: 2024-05-20T10:35:17.412Z
 generator: Upptime <https://github.com/upptime/upptime>
