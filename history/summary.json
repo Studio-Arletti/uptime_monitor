@@ -74,11 +74,11 @@
     "url": "$NOMINATIM_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "atlasposting-nominatim-maps-service",
-    "status": "up",
+    "status": "down",
     "uptime": "93.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "88.97%",
     "time": 396,
     "timeDay": 320,
@@ -139,7 +139,8 @@
       "2026-09-27": 1440,
       "2026-11-24": 873,
       "2026-11-23": 1440,
-      "2026-11-22": 1396
+      "2026-11-22": 1396,
+      "2026-12-27": 5
     }
   },
   {
@@ -270,7 +271,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "aepcloud",
     "status": "down",
-    "uptime": "93.11%",
+    "uptime": "93.10%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -284,7 +285,7 @@
       "2026-01-25": 32,
       "2026-03-06": 53,
       "2026-06-03": 23,
-      "2026-12-27": 24,
+      "2026-12-27": 45,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
